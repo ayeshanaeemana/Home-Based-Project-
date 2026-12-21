@@ -22,4 +22,4 @@ Tools & Libraries
 Project Goal
 The main goal of this project was to practice data cleaning, explore apartment data, and understand patterns through charts and visualizations.
 Conclusion
-This project helped me improve my Python, data cleaning, data analysis, and visualization skills.
+This project helped me improve my Python, data cleaning, data analysis, and visualization skills. 
